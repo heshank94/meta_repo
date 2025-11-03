@@ -1,0 +1,6 @@
+[submodule "Test1"]
+	path = Test1
+	url = ../Test1
+[submodule "Test2"]
+	path = Test2
+	url = ../Test2
